@@ -87,3 +87,25 @@ If you find our work helpful, please consider citing the following papers
       primaryClass={cs.CV}
 }
 ```
+
+## Citing this fork
+
+For the original work, please cite [zai-org/CogVLM2](https://github.com/zai-org/CogVLM2) and follow its citation instructions. Use the entry below to identify this fork.
+
+Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2024cogvlm2,
+  author       = {{zai-org/CogVLM2 contributors} and Gökay Aydoğan},
+  title        = {{CogVLM2 (gokayfem fork of zai-org/CogVLM2)}},
+  year         = {2024},
+  howpublished = {\url{https://github.com/gokayfem/CogVLM2}},
+  note         = {GitHub fork of zai-org/CogVLM2, maintained by gokayfem},
+  url          = {https://github.com/gokayfem/CogVLM2}
+}
+```
+
+</details>
